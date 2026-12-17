@@ -12,4 +12,4 @@ Sistema de gestión de inventario y ventas de videojuegos retro desarrollado en 
 - **Gestión de dependencias:** Apache Maven
 - **Base de datos:** Oracle Database (`JDBC`)
 - **Control de versiones:** Git / GitHub
-<img width="307" height="285" alt="logo" src="https://github.com/user-attachments/assets/a089981c-0e4d-43e8-84e2-3ab206c93300" />
+<img width="307" height="185" alt="logo" src="https://github.com/user-attachments/assets/a089981c-0e4d-43e8-84e2-3ab206c93300" />
