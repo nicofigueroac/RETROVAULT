@@ -1,0 +1,11 @@
+cl\duoc\librovivo\App.class
+cl\duoc\librovivo\Launcher.class
+cl\duoc\librovivo\model\ArticuloRetro.class
+cl\duoc\librovivo\model\Vendible.class
+cl\duoc\librovivo\dao\MaterialDAO.class
+cl\duoc\librovivo\dao\MaterialDAOImpl.class
+cl\duoc\librovivo\dao\PersistenciaException.class
+cl\duoc\librovivo\controller\MainController.class
+cl\duoc\librovivo\model\JuegoCD.class
+cl\duoc\librovivo\model\JuegoCaset.class
+cl\duoc\librovivo\conexion\ConexionBD.class

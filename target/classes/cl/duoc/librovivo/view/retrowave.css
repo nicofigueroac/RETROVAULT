@@ -1,0 +1,32 @@
+.root {
+    -fx-base: #1b1528;
+    -fx-background: #14101f;
+    -fx-control-inner-background: #1f192e;
+    -fx-text-fill: #f8fafc;
+}
+
+.label {
+    -fx-text-fill: #f8fafc;
+}
+
+.table-view {
+    -fx-background-color: #1b1528;
+    -fx-table-cell-border-color: #2e2542;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #f8fafc;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #1b1528;
+}
+
+.table-row-cell:even {
+    -fx-background-color: #221b33;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #7c3aed;
+    -fx-text-fill: #ffffff;
+}
